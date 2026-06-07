@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.png
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+*.swp
